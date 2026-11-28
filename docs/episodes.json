@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "11月29日 週末版 AI株が反発し米国株が大幅高ほか",
+    "summary": "AI・半導体株の買い戻しで約1年7か月ぶりの大幅な週間上昇となったアメリカ株、ふるさと納税の仲介サイトの手数料を引き下げる政府・与党の検討、民間ロケット「カイロス」4号機の打ち上げ日決定と、来週の注目予定を振り返る週末版。資産形成コラムは住宅ローン控除のしくみ、AI活用コラムはGeminiのキャンバスで手書きのラフからEC商品ページの画面の試作を作る方法",
+    "sources": [
+      "AP通信（AOL掲載）：Wall Street stages major comeback during Thanksgiving-shortened trading week（2026-11-27 / 2026-11-27）https://www.aol.com/articles/wall-street-stages-major-comeback-020010000.html",
+      "AP通信（Yahoo Finance掲載）：How major US stock indexes fared Friday 11/27/2026（2026-11-27 / 2026-11-27）https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html",
+      "時事通信：ふるさと納税手数料、引き下げへ 段階的に10％未満に―政府・与党（2026-11-27 / 2026-11-27）https://www.jiji.com/jc/article?k=2026112700994&g=pol",
+      "共同通信（新潟日報）：ふるさと納税手数料、規制検討 段階的な引き下げ想定（2026-11-27 / 2026-11-27）https://www.niigata-nippo.co.jp/articles/-/951136",
+      "朝日新聞（Yahoo!ニュース掲載）：政府・与党、ふるさと納税の仲介手数料の上限規制を検討（2026-11-27 / 2026-11-27）https://news.yahoo.co.jp/articles/88b74da36ed5e033f809447bdb181c79c16cfb37",
+      "日本経済新聞：スペースワン、ロケット「カイロス」4号機を27年1月22日に打ち上げ（2026-11-24 / 2026-11-24）https://www.nikkei.com/article/DGXZQOUC248C30U6A121C2000000/",
+      "産経新聞（Yahoo!ニュース掲載）：カイロスロケット4号機、来年1月22日に打ち上げ 日本の民間初の衛星軌道投入目指す（2026-11-24 / 2026-11-24）https://news.yahoo.co.jp/articles/23c69100adf4f4486ce82b2140b79689ffa9c1a6",
+      "日本経済新聞：ドコモ携帯料金値上げやNVIDIAフアンCEO聴取 今週の予定11月29日〜（予定 2026-11-29〜12-05 / 2026-11-28）https://www.nikkei.com/article/DGXZQOCD263B50W6A121C2000000/",
+      "ケータイ Watch（Impress）：ドコモ、一部旧プランを12月1日から値上げ（発表 2026-09-25・実施 2026-12-01 / 2026-09-25）https://k-tai.watch.impress.co.jp/docs/news/2143285.html",
+      "ANN（KSB瀬戸内海放送）：ガソリン補助金 12月以降に段階的縮小へ 高市首相が表明（2026-10-29 / 2026-10-29）https://news.ksb.co.jp/ann/article/17008837",
+      "ロイター（Yahoo Finance掲載）：OPEC+ holds oil output steady, agrees capacity mechanism（2026-11-01 / 2026-11-01）https://finance.yahoo.com/news/opec-set-hold-oil-output-102114025.html",
+      "国土交通省：住宅ローン減税（令和8年度税制改正後）Q&A（確認日 2026-11-29）https://www.mlit.go.jp/jutakukentiku/house/content/002011976.pdf"
+    ],
+    "url": "https://github.com/knishida00/morning-news/releases/download/ep-2026-11-29/2026-11-29.mp3",
+    "bytes": 5955334,
+    "seconds": 744,
+    "sha": "c149345a50de7a0f5b9a461a9692ddcdfe1597a2",
+    "rev": 1,
+    "play_url": "https://knishida00.github.io/morning-news/audio/2026-11-29.mp3"
+  },
+  {
     "date": "2026-11-28",
     "title": "11月28日 週末版 東京の物価2.9％上昇ほか",
     "summary": "電気・ガス代の補助終了で伸びが広がった11月の東京都区部の物価、JERAによるアンソロピックやメタとのデータセンター誘致の交渉、京セラの過去最大9000億円の設備投資計画、JAXAの月面探査車の試験走行の公開と、来週の注目予定を振り返る週末版。資産形成コラムは地震保険のしくみと保険料控除、AI活用コラムはGeminiのスキルにドライブの資料を付けて調査票のたたき台を作る方法",
