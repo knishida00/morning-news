@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "12月2日 円が160円台に下落、米金利5％超えほか",
+    "summary": "強い米経済指標とFRBの利上げ観測で米長期金利が5％を超え、円が7月末の介入以来の安値となる160円台に下落、AI投資で7四半期連続増の7〜9月期の設備投資、アマゾンの新しいAI半導体と日米の株高、57社が集まった核融合発電の企業連合の発足。資産形成コラムは住民税のしくみ、AI活用コラムはGoogleドキュメントのGeminiのスキルで定例会議の議事録を自社の型に整える方法",
+    "sources": [
+      "ブルームバーグ：円が160円台後半に下落、介入警戒感強まる－堅調な米指標でドル買い（2026-12-01 / 2026-12-01）https://www.bloomberg.com/jp/news/articles/2026-12-01/TPDJC0T3BZM500",
+      "Bloomberg：US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount（2026-12-01 / 2026-12-01）https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
+      "共同通信：NY円、159円79～89銭（2026-12-01 / 2026-12-01）https://news.yahoo.co.jp/articles/5caba650f020eafd18f8175ced3a15acd28b3a0d",
+      "ISM（PR Newswire）：Manufacturing PMI at 55.4%; November 2026 ISM Manufacturing PMI Report（2026-12-01 / 2026-12-01）https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html",
+      "時事通信：7～9月期の法人企業統計の設備投資は5.4％増加した（2026-12-01 / 2026-12-01）https://www.jiji.com/jc/article?k=2026120100236&g=flash&m=rss",
+      "ロイター（ニューズウィーク日本版）：法人企業統計、7─9月設備投資5.4％増 ＡＩ需要で7期連続プラス（2026-12-01 / 2026-12-01）https://www.newsweekjapan.jp/articles/-/341843",
+      "時事通信：7～9月経常益、12.0％増＝法人企業統計（2026-12-01 / 2026-12-01）https://finance.yahoo.co.jp/news/detail/7452c345029678d2d0f24437d812416c643cac4f",
+      "CNBC：Amazon releases open-weight AI model（2026-12-01 / 2026-12-01）https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+      "DCD：AWS launches new inference chip and agentic reasoning model（2026-12-01 / 2026-12-01）https://www.datacenterdynamics.com/en/news/aws-launches-new-inference-chip-and-agentic-reasoning-model/",
+      "共同通信：東証終値、285円高（2026-12-01 / 2026-12-01）https://news.yahoo.co.jp/articles/69e357196326832f54953f1446a162bc43f076ac",
+      "日本経済新聞：核融合発電、商用化へ日本連合 関電・三菱重など57社が国産供給網（2026-11-30 / 2026-11-30）https://www.nikkei.com/article/DGXZQOUC279FX0X21C26A1000000/",
+      "テレ東BIZ：核融合 商用化へ57社連携 スターライトエンジン（2026-11-30 / 2026-11-30）https://txbiz.tv-tokyo.co.jp/txn/news_txn/post_353378"
+    ],
+    "url": "https://github.com/knishida00/morning-news/releases/download/ep-2026-12-02/2026-12-02.mp3",
+    "bytes": 6216140,
+    "seconds": 777,
+    "sha": "1dd61b8dbd4fa29b3f3fc2ab8134507c916b1579",
+    "rev": 1,
+    "play_url": "https://knishida00.github.io/morning-news/audio/2026-12-02.mp3"
+  },
+  {
     "date": "2026-12-01",
     "title": "12月1日 植田総裁が12月利上げに含みほか",
     "summary": "12月の会合での利上げに含みを持たせた植田日銀総裁の名古屋での講演、半導体製造装置の減産で2か月ぶりに低下した10月の鉱工業生産と中国の景気、次のAIモデルの開発を延期し法規制を提案したアンソロピック、日本の小型レーダー衛星14機目の軌道投入。資産形成コラムは投資信託の分配金のしくみ、AI活用コラムはGoogleドキュメントでWordの版を比べGeminiで表示の変更点を点検する方法",
