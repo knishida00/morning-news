@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "12月3日 バフェット氏死去と日本の商社株ほか",
+    "summary": "日本の五大商社の大株主だったバフェット氏の死去と東京市場の反応、米司法省の召喚状と議会の追及で下げたエヌビディア、円の161円台と財務相のけん制を含むきのうの市況、病院経営の改善で2027年度の診療報酬の臨時改定が見送られる公算、ちいかわが横綱の日経MJヒット商品番付。資産形成コラムは源泉徴収票の読み方、AI活用コラムはGoogleドキュメントでGemini Notebookの資料を呼び出し調査サマリを出典つきで下書きする方法",
+    "sources": [
+      "ロイター（Yahoo!ニュース）：「投資の神様」ウォーレン・バフェット氏が死去、96歳（2026-12-01 米国時間 / 2026-12-02）https://news.yahoo.co.jp/articles/a8be73600d7dff508fa7a16b46f6789f197cdc54",
+      "Fox Business：Warren Buffett dies at 96 as Berkshire Hathaway announces his death（2026-12-01 / 2026-12-01）https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96",
+      "時事通信：五大商社株、長期保有へ 新体制でも―バークシャー（2025-12 / 2025-12-27）https://www.jiji.com/jc/article?k=2025122700213&g=int",
+      "ブルームバーグ：エヌビディア法務責任者を米議会が追及、半導体輸出規制の順守巡り（2026-12-02 / 2026-12-02）https://www.bloomberg.com/jp/news/articles/2026-12-02/TPFLSJKIUPT400",
+      "時事通信：スパイ疑惑、情報流出否定 エヌビディアCEO、議会聴取で（2026-12-01 米国時間 / 2026-12-02）https://www.jiji.com/jc/article?k=2026120200183&g=int&m=rss",
+      "24/7 Wall St.：NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes（2026-12-02 / 2026-12-02）https://247wallst.com/investing/2026/12/02/nvidia-falls-3-as-doj-subpoenas-it-in-china-chip-smuggling-probes-intel-slips-3-despite-topping-a-5b-custom-chip-run-rate-amd-dips/",
+      "時事通信（Infoseek）：円160円台後半、4カ月ぶり安値＝財務相「断固たる措置も」（2026-12-02 / 2026-12-02）https://news.infoseek.co.jp/article/jiji_2026120200385",
+      "共同通信：東証終値276円高（2026-12-02 / 2026-12-02）https://news.yahoo.co.jp/articles/e3f8031fa82fb54e6c939b09b8455bf72d8e114c",
+      "共同通信：27年度診療報酬改定見送り公算 病院の半数超黒字、経営上向き（2026-12-02 / 2026-12-02）https://www.tokyo-np.co.jp/article/532138",
+      "時事通信：一般病院、3.0％の赤字 物価、人件費増が重荷に―厚労省（2026-12-02 / 2026-12-02）https://www.jiji.com/jc/article?k=2026120200270&g=eco",
+      "日本経済新聞：日経MJヒット商品番付2026 横綱は「ちいかわ」「ホルムズ値上げ」守りの消費に（2026-12-01 / 2026-12-01）https://www.nikkei.com/article/DGXZQOUC245200U6A121C2000000/",
+      "日経クロストレンド：【日経トレンディヒット商品10～12位】映画ちいかわ興収180億円の理由（2026-11 / 2026-11）https://xtrend.nikkei.com/atcl/contents/18/01506/00009/"
+    ],
+    "url": "https://github.com/knishida00/morning-news/releases/download/ep-2026-12-03/2026-12-03.mp3",
+    "bytes": 6031403,
+    "seconds": 754,
+    "sha": "4e471199d08f44703c0f5ceec1d2938ff3456795",
+    "rev": 1,
+    "play_url": "https://knishida00.github.io/morning-news/audio/2026-12-03.mp3"
+  },
+  {
     "date": "2026-12-02",
     "title": "12月2日 円が160円台に下落、米金利5％超えほか",
     "summary": "強い米経済指標とFRBの利上げ観測で米長期金利が5％を超え、円が7月末の介入以来の安値となる160円台に下落、AI投資で7四半期連続増の7〜9月期の設備投資、アマゾンの新しいAI半導体と日米の株高、57社が集まった核融合発電の企業連合の発足。資産形成コラムは住民税のしくみ、AI活用コラムはGoogleドキュメントのGeminiのスキルで定例会議の議事録を自社の型に整える方法",
