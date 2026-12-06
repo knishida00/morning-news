@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "12月7日 日銀が今月1.5％への利上げ方針と報道ほか",
+    "summary": "日銀が今月の会合で政策金利を1.5％に上げる方針を政府に伝えたとの報道、食料品の消費税減税とその後の所得連動の支援金、ルネサスによるシャープ亀山第2工場の買収検討、AIと暗号への不安で急落したビットコインとAI2社の声明、安川電機の両腕で働くAIロボットの発売。資産形成コラムはボーナスの使い道を先に3つに分ける方法、AI活用コラムはGoogleスプレッドシートのGeminiでNG表現リストを整える方法",
+    "sources": [
+      "共同通信（Infoseekニュース）：【独自】日銀、1.5％に今月利上げへ 物価抑制、37年ぶり年3回（2026-12-06 / 2026-12-06）https://news.infoseek.co.jp/article/kyodo_1502196747423825934/",
+      "ロイター（Investing.com掲載）：BOJ has told Japan government it plans to raise rate to 1.5%, Kyodo reports（2026-12-06 / 2026-12-06）https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540",
+      "時事通信：最大10万円給付で調整 29年度以降の支援金、子4万円加算―政府（2026-12-04 / 2026-12-04）https://www.jiji.com/jc/article?k=2026120404304&g=eco",
+      "共同通信（神奈川新聞掲載）：所得連動型給付、最大10万円（2026-12-04 / 2026-12-04）https://www.kanaloco.jp/news/social/article-1326178.html",
+      "NHK：参院自民・立民 消費税減税法案 首相の出席求め7日質疑で合意（2026-12-04 / 2026-12-04）https://news.web.nhk/newsweb/na/nd-20261204de86201",
+      "NHK：ルネサス シャープの亀山第2工場買収を検討（2026-12-04 / 2026-12-04）https://news.web.nhk/newsweb/na/nd-20261204de86165",
+      "読売新聞（Infoseekニュース）：シャープ亀山第２工場、ルネサスが買収検討（2026-12-04 / 2026-12-04）https://news.infoseek.co.jp/article/yomiuri_20261204_gyt1t00235/",
+      "時事通信（Yahoo!ニュース）：ビットコイン、3年ぶり安値 AI進歩で暗号技術に不安（2026-12-05 / 2026-12-05）https://news.yahoo.co.jp/articles/3ca44ca2a58cabd2366eadca2067f0f6a4fb8600",
+      "OpenAI公式：Joint statement from OpenAI and Anthropic on recent advances in cryptography（2026-12-05 / 2026-12-05）https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "TechCrunch：OpenAI and Anthropic say newfound cryptography vulnerabilities aren't an immediate threat（2026-12-05 / 2026-12-05）https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "MONOist：安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ（2026-12-01 / 2026-12-03）https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html",
+      "Google Workspace公式ブログ：June Workspace Drops: AI updates for Drive, Sheets, & Gmail（機能解説 / 2026-06）https://workspace.google.com/blog/product-announcements/june-2026-workspace-feature-drop"
+    ],
+    "url": "https://github.com/knishida00/morning-news/releases/download/ep-2026-12-07/2026-12-07.mp3",
+    "bytes": 5376878,
+    "seconds": 672,
+    "sha": "3f0265e6e01098e454f50f9b41f915efb30f632d",
+    "rev": 1,
+    "play_url": "https://knishida00.github.io/morning-news/audio/2026-12-07.mp3"
+  },
+  {
     "date": "2026-12-06",
     "title": "12月6日 週末版 ホンダ社長に49歳の四竈氏ほか",
     "summary": "49歳の四竈真人取締役を社長に昇格させるホンダの人事、エアトランクの日本での約3兆円のデータセンター投資計画、日本製EVを優遇策の対象外とするEUの修正案、日産ルークスの累計10万台と、来週のGDP改定値・EUの合意・FOMCを振り返る週末版。資産形成コラムは遺族年金のしくみ、AI活用コラムはClaude in Chromeのショートカットと予約実行で競合商品の価格やレビューの定点観測を半自動にする方法",
