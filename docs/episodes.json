@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "12月8日 AI株安が日米で続く テスラ・スペースX統合破談ほか",
+    "summary": "AI・半導体株の売りが続いた月曜の日米の株式市場と円相場、アンソロピックのアモデイCEOによる「中国を含む検証可能な開発停止なら賛成」の表明とAI株の下落、テスラとスペースXの統合協議の打ち切り、過去最多となった米国の感謝祭商戦の買い物客。資産形成コラムはインデックス型とアクティブ型の投資信託の違い、AI活用コラムはClaudeに統合されたClaude Designで商品ページのデザインのルールを言葉にし、制作会社への指示に使う方法",
+    "sources": [
+      "日本経済新聞：日経平均大引け 続落 321円安の5万9623円（2026-12-07 / 2026-12-07）https://www.nikkei.com/article/DGXZQOFL074W80X01C26A2000000/",
+      "株探：日経平均 大引け｜続落、朝高もAI・半導体関連の一角が売られる（2026-12-07 / 2026-12-07）https://kabutan.jp/news/marketnews/?b=n202612071263",
+      "Kiplinger：Nvidia, Tesla Drag the Nasdaq Down 360 Points: Stock Market Today（2026-12-07 / 2026-12-07）https://www.kiplinger.com/investing/stocks/nvidia-tesla-drag-the-nasdaq-down-360-points-stock-market-today",
+      "財経新聞：12月7日のNY為替・原油概況（2026-12-07 / 2026-12-08）https://www.zaikei.co.jp/article/20261208/880992.html",
+      "AFP＝時事（AFPBB News）：「中国参加ならAI開発停止を」 アンソロピックCEO（2026-12-07 / 2026-12-07）https://www.afpbb.com/articles/-/3666123",
+      "Investing.com：Anthropic shares fall as CEO Amodei reiterates call for AI development slowdown（2026-12-07 / 2026-12-07）https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-calls-for-global-verifiable-ai-pause-including-china-5069910",
+      "CNBC：Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer（2026-12-04 / 2026-12-04）https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "時事通信：米テスラとスペースＸ、統合破談 「条件合意できず」（2026-12-07 / 2026-12-07）https://www.jiji.com/jc/article?k=2026120700946&g=int",
+      "CNN.co.jp：テスラとスペースX、統合協議を打ち切り 実現していれば史上最大の企業合併（2026-12-07 / 2026-12-08）https://www.cnn.co.jp/business/35255969.html",
+      "全米小売業協会（NRF）公式：Record 219.7 million consumers shop over Thanksgiving holiday weekend（2026-12-01 / 2026-12-01）https://nrf.com/media-center/press-releases/record-219-7-million-consumers-shop-over-thanksgiving-holiday-weekend",
+      "FashionUnited：US Thanksgiving weekend shopping hits record 219.7 million consumers（2026-12-01 / 2026-12-02）https://fashionunited.com/news/retail/us-thanksgiving-weekend-shopping-hits-record-219-7-million-consumers/2026120276094",
+      "金融庁資料：つみたて投資枠の対象商品の基準（信託報酬の上限）（制度解説 / 2025-04-22）https://www.fsa.go.jp/singi/nisa_kaigi/siryou/20250422/02.pdf"
+    ],
+    "url": "https://github.com/knishida00/morning-news/releases/download/ep-2026-12-08/2026-12-08.mp3",
+    "bytes": 5834544,
+    "seconds": 729,
+    "sha": "77c71f73017cfeb64bcfcb81f6671a96201d136c",
+    "rev": 1,
+    "play_url": "https://knishida00.github.io/morning-news/audio/2026-12-08.mp3"
+  },
+  {
     "date": "2026-12-07",
     "title": "12月7日 日銀が今月1.5％への利上げ方針と報道ほか",
     "summary": "日銀が今月の会合で政策金利を1.5％に上げる方針を政府に伝えたとの報道、食料品の消費税減税とその後の所得連動の支援金、ルネサスによるシャープ亀山第2工場の買収検討、AIと暗号への不安で急落したビットコインとAI2社の声明、安川電機の両腕で働くAIロボットの発売。資産形成コラムはボーナスの使い道を先に3つに分ける方法、AI活用コラムはGoogleスプレッドシートのGeminiでNG表現リストを整える方法",
