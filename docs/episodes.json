@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "12月9日 7～9月GDP年率0.8％減に下方修正ほか",
+    "summary": "7～9月期GDP改定値の下方修正と街角景気の判断引き下げ、東京株の6万円回復とニューヨーク株の反発、10月の経常黒字の縮小と貿易赤字、エヌビディアなどによるAIエージェントの共通規格づくり、国内14社による先端半導体パッケージ技術の成果。資産形成コラムは健康保険の扶養のしくみ、AI活用コラムはGemini Notebookのサイト作成機能で製品FAQやNG表現をまとめた社内向けの確認サイトを作る方法",
+    "sources": [
+      "日本経済新聞：実質GDP年率0.8%減に下方修正 7〜9月改定値、住宅や輸出が下振れ（2026-12-08 / 2026-12-08）https://www.nikkei.com/article/DGXZQOUA0777U0X01C26A2000000/",
+      "NHK：7-9月期GDP改定値 年率-0.8％ 速報値から下方修正（2026-12-08 / 2026-12-08）https://news.web.nhk/newsweb/na/nd-20261208de88105",
+      "テレビ東京：11月の景気ウオッチャー調査 現状判断指数が2カ月連続の低下（2026-12-08 / 2026-12-08）https://txbiz.tv-tokyo.co.jp/you/news/post_353944",
+      "共同通信：街角景気2カ月連続悪化 11月、物価高に懸念（2026-12-08 / 2026-12-08）https://news.yahoo.co.jp/articles/2a24ffc2a3d040a9a026a805ba43f0fa5ea13b28",
+      "共同通信：東証終値388円高（2026-12-08 / 2026-12-08）https://news.yahoo.co.jp/articles/9079c94cb513536234337693607015cd15826ec4",
+      "日本経済新聞：外為17時 円相場、続伸 160円台半ば（2026-12-08 / 2026-12-08）https://www.nikkei.com/article/DGXZQOFL084SY0Y6A201C2000000/",
+      "Yahoo Finance：Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus（2026-12-08 / 2026-12-08）https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+      "NHK：10月経常収支 1兆9034億円の黒字 黒字額は前年同月比で縮小（2026-12-08 / 2026-12-08）https://news.web.nhk/newsweb/na/nd-20261208de88127",
+      "共同通信：経常黒字1兆9034億円 10月、貿易収支は赤字（2026-12-08 / 2026-12-08）https://news.yahoo.co.jp/articles/06497a7dc79a874a36a9efe5d987673ee8dddf42",
+      "共同通信：AIエージェント共通規格 エヌビディアなど4社協力（2026-12-07 / 2026-12-08）https://news.yahoo.co.jp/articles/3672150950000523e536cd485ecd8ca970c2d76e",
+      "ITPro：Nvidia, OpenAI, and Microsoft team up on agent interoperability consortium（2026-12-07 / 2026-12-08）https://www.itpro.com/artificial-intelligence/agentic-ai/nvidia-openai-and-microsoft-team-up-on-agent-interoperability-consortium",
+      "MONOist：生成AI時代の先端半導体、レゾナックが1／1μm微細配線形成と140mm角大型化（2026-12-07 / 2026-12-07）https://monoist.itmedia.co.jp/mn/articles/2612/07/news057.html"
+    ],
+    "url": "https://github.com/knishida00/morning-news/releases/download/ep-2026-12-09/2026-12-09.mp3",
+    "bytes": 6055435,
+    "seconds": 757,
+    "sha": "b664920f59ecd9180a06185e2f106dd49e81e1fd",
+    "rev": 1,
+    "play_url": "https://knishida00.github.io/morning-news/audio/2026-12-09.mp3"
+  },
+  {
     "date": "2026-12-08",
     "title": "12月8日 AI株安が日米で続く テスラ・スペースX統合破談ほか",
     "summary": "AI・半導体株の売りが続いた月曜の日米の株式市場と円相場、アンソロピックのアモデイCEOによる「中国を含む検証可能な開発停止なら賛成」の表明とAI株の下落、テスラとスペースXの統合協議の打ち切り、過去最多となった米国の感謝祭商戦の買い物客。資産形成コラムはインデックス型とアクティブ型の投資信託の違い、AI活用コラムはClaudeに統合されたClaude Designで商品ページのデザインのルールを言葉にし、制作会社への指示に使う方法",
