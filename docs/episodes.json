@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "12月11日 NY株1586ドル安 米物価3.7％上昇ほか",
+    "summary": "米11月の消費者物価と、ダウ1586ドル安となったニューヨーク株の急落、11月の企業物価7.7％上昇、10～12月期の大企業の景況感、ブロードコムのAI半導体売上の急増、水星探査機「みお」の分離成功。資産形成コラムはトータルリターンで運用成績を見る方法、AI活用コラムはCopilotアプリの中でExcelとPowerPointを作る機能で取引先向けの定例資料を速くする方法",
+    "sources": [
+      "共同通信（Yahoo!ニュース掲載）：NY株急落、1586ドル安（2026-12-10 米国時間 / 2026-12-11）https://news.yahoo.co.jp/articles/43ceee441347c707975b5e02345a4563e6d08459",
+      "AP（KSL掲載）：The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high（2026-12-10 / 2026-12-10）https://www.ksl.com/article/news/business/the-sp-500-sinks-29-and-the-dow-drops-1500-in-a-wipeout-on-wall-street-as-inflation-stays-high/51650990",
+      "CNBC：CPI inflation report November 2026（2026-12-10 / 2026-12-10）https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "時事通信：11月の米消費者物価、3.7%上昇 インフレ圧力根強く（2026-12-10 / 2026-12-10）https://www.jiji.com/jc/article?k=2026121001420&g=int&m=rss",
+      "日本経済新聞：外為17時 円相場、反発 161円台前半 FOMC後の米金利低下で（2026-12-10 / 2026-12-10）https://www.nikkei.com/article/DGXZQOFL1088U0Q6A211C2000000/",
+      "時事通信：11月の企業物価、7.7%上昇 日銀（2026-12-10 / 2026-12-10）https://www.jiji.com/jc/article?k=2026121000442&g=eco",
+      "共同通信（中日新聞掲載）：11月企業物価7.7%上昇 伸び率拡大（2026-12-10 / 2026-12-10）https://www.chunichi.co.jp/article/1351462",
+      "テレビ東京：大企業景況感 2期連続プラス 製造・非製造とも堅調（2026-12-10 / 2026-12-10）https://txbiz.tv-tokyo.co.jp/wbs/news/post_354161",
+      "共同通信（東京新聞掲載）：景況感、2四半期連続プラス 10～12月、半導体需要で（2026-12-10 / 2026-12-10）https://www.tokyo-np.co.jp/article/533988",
+      "テレビ東京：米ブロードコム決算 AI半導体売上高 3.5倍に（2026-12-09 米国時間 / 2026-12-10）https://txbiz.tv-tokyo.co.jp/nms/news/post_354099",
+      "Investing.com：Earnings call transcript: Broadcom tops Q4 2026 forecasts, lifts AI outlook（2026-12-09 米国時間 / 2026-12-10）https://in.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5749875",
+      "共同通信（秋田魁新報掲載）：日本の水星探査機みお、分離 日欧共同、来春に本格始動（2026-12-10 / 2026-12-10）https://www.sakigake.jp/news/article/20261210CO0037/"
+    ],
+    "url": "https://github.com/knishida00/morning-news/releases/download/ep-2026-12-11/2026-12-11.mp3",
+    "bytes": 5968082,
+    "seconds": 746,
+    "sha": "53f675d4ef190b9bfbb5035ebdc94009baf8cb93",
+    "rev": 1,
+    "play_url": "https://knishida00.github.io/morning-news/audio/2026-12-11.mp3"
+  },
+  {
     "date": "2026-12-10",
     "title": "12月10日 米FRBが今年2回目の利上げほか",
     "summary": "米FRBの0.25％利上げと来年2回の追加利上げの見通し、円相場の161円台、東京株の6万円割れ、浜岡原発の再稼働審査の事実上の凍結、富士通のフィジカルAI基盤、LINEヤフーの地図アプリ「Maproom」。資産形成コラムは年次有給休暇のしくみ、AI活用コラムはGoogle Workspaceに組み込まれるGeminiエージェントで外部パートナーとのメールから進行管理表を作る方法",
