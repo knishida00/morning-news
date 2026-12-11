@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "12月12日 週末版 日経平均2249円安と消費減税法案ほか",
+    "summary": "金曜に2249円安となった日経平均、参院特別委で否決された食料品の消費減税法案、5年で66.3兆円とした防衛費と法人税を含む財源の検討、九州電力・東芝・ソニーのAIデータセンター実証、インテージの「2026年売れたもの」と、来週の日銀短観・消費減税法案の採決・日銀会合を振り返る週末版。資産形成コラムは相続登記の義務化、AI活用コラムは日本語に対応したスプレッドシートのキャンバス機能で調査の集計結果を切り替えて見られる画面を作る方法",
+    "sources": [
+      "日本経済新聞：東証大引け 日経平均は大幅反落 AI投資懸念や米利上げ警戒で2200円安（2026-12-11 / 2026-12-11）https://www.nikkei.com/article/DGXZQOFL1156T0R11C26A2000000/",
+      "テレビ朝日系（ANN）：日経平均株価終値 前日比2249円安 終値5万7564円（2026-12-11 / 2026-12-11）https://news.yahoo.co.jp/articles/2dba094a353c8ac16841b9663604e7b3d8ddd40e",
+      "共同通信：東京円、161円台前半（2026-12-11 / 2026-12-11）https://news.yahoo.co.jp/articles/da0c0e4c7dd56504822fd23fb42d772bbb55cf6d",
+      "CNBC：Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week（2026-12-11 / 2026-12-11）https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+      "産経新聞：臨時国会、23日まで11日間延長 消費減税法案、参院特別委で否決（2026-12-11 / 2026-12-11）https://news.yahoo.co.jp/articles/e5ce2b40c20571d37d0630e9e13ba5c795a39ca2",
+      "毎日新聞：消費減税法案、参院特別委で否決 与党、本会議で逆転可決目指す（2026-12-11 / 2026-12-11）https://topics.smt.docomo.ne.jp/article/mainichi/politics/mainichi-20261211k0000m010298000c",
+      "時事通信：防衛費、5年で66.3兆円 高市首相「法人税含め財源検討」（2026-12-11 / 2026-12-11）https://www.jiji.com/jc/article?k=2026121101145&g=pol",
+      "日本経済新聞：防衛費5年間66.3兆円、首相が表明 法人税増税を検討（2026-12-11 / 2026-12-11）https://www.nikkei.com/article/DGXZQOUA1110Y0R11C26A2000000/",
+      "東芝（プレスリリース）：旧川内発電所跡地におけるソブリンAI対応の次世代AIデータセンター実現に向けた実証事業の検討を開始します（2026-12-09 / 2026-12-09）https://digitalpr.jp/r/150481",
+      "日本経済新聞：東芝など、ソブリンAI向けデータセンター実証を検討へ（2026-12-09 / 2026-12-09）https://www.nikkei.com/article/DGXZQOUC093V60Z01C26A2000000/",
+      "インテージ（プレスリリース）：推し活、健康、物価高「2026年、売れたものランキング」（2026-12-07 / 2026-12-07）https://prtimes.jp/main/html/rd/p/000000299.000036691.html",
+      "朝日新聞：日銀、1.5%程度に利上げの公算大 12月会合（2026-12 / 2026-12）https://news.yahoo.co.jp/articles/b06c83a46ee358f2379e4252423eb257ae4aaa89"
+    ],
+    "url": "https://github.com/knishida00/morning-news/releases/download/ep-2026-12-12/2026-12-12.mp3",
+    "bytes": 6091380,
+    "seconds": 761,
+    "sha": "1c2d78acecdabfa73ab12c86cc31ca3952cff54b",
+    "rev": 1,
+    "play_url": "https://knishida00.github.io/morning-news/audio/2026-12-12.mp3"
+  },
+  {
     "date": "2026-12-11",
     "title": "12月11日 NY株1586ドル安 米物価3.7％上昇ほか",
     "summary": "米11月の消費者物価と、ダウ1586ドル安となったニューヨーク株の急落、11月の企業物価7.7％上昇、10～12月期の大企業の景況感、ブロードコムのAI半導体売上の急増、水星探査機「みお」の分離成功。資産形成コラムはトータルリターンで運用成績を見る方法、AI活用コラムはCopilotアプリの中でExcelとPowerPointを作る機能で取引先向けの定例資料を速くする方法",
