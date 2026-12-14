@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-15",
+    "title": "12月15日 短観35年半ぶり高水準と消費減税法成立ほか",
+    "summary": "大企業製造業の景況感が約35年半ぶりの高さとなった日銀短観、参院本会議で逆転可決された食料品の消費減税法、市場予想を上回ったオラクルの決算、三井不動産などの量子の共創拠点づくり。資産形成コラムは金利と債券の値段の関係、AI活用コラムはClaudeのエクスプロアで社内向けの計算ツールを共有する方法",
+    "sources": [
+      "産経新聞（Yahoo!ニュース掲載）：日銀12月短観、景況感は35年半ぶりの高水準 投資意欲も高く、利上げ継続に追い風（2026-12-14 / 2026-12-14）https://news.yahoo.co.jp/articles/53977f361fb632402492cd3c298c8b0cd252c7bd",
+      "東京新聞（共同通信）：大企業製造業、7期連続の改善 日銀12月短観、非製造業も（2026-12-14 / 2026-12-14）https://www.tokyo-np.co.jp/article/534722",
+      "日本経済新聞：日経平均終値1118円高、AI株反発（2026-12-14 / 2026-12-14）https://nikkei.com/article/DGXZQOUB140F0TU6A211C2000000",
+      "日本経済新聞：消費税減税法が成立、2年限定で食品1% 首相「物価上昇の負担軽減」（2026-12-14 / 2026-12-14）https://www.nikkei.com/article/DGXZQOUA141E60U6A211C2000000/",
+      "Bloomberg：消費税減税法案を参院本会議で採決へ－与党は無所属議員などの賛同得て逆転可決を模索（2026-12-14 / 2026-12-14）https://www.bloomberg.com/jp/news/articles/2026-12-14/TPPTMUT9NJLT00",
+      "時事通信：消費減税法案、午後採決 与党「逆転可決」狙う（2026-12-14 / 2026-12-14）https://www.jiji.com/jc/article?k=2026121400126&g=pol",
+      "Oracle（プレスリリース）：Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion（2026-12-14 米国時間 / 2026-12-14）https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html",
+      "Investing.com：Oracle stock climbs as Q2 earnings and revenue top estimates（2026-12-14 米国時間 / 2026-12-14）https://in.investing.com/news/stock-market-news/oracle-stock-climbs-as-q2-earnings-and-revenue-top-estimates-5757110",
+      "CNBC：Stock market news for Dec. 14, 2026（2026-12-14 米国時間 / 2026-12-14）https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+      "三井不動産・RISE-A（プレスリリース）：日本橋で半導体・フィジカルAIの産業集積を加速 量子を新たな注力領域に「RISE-A Quantum Initiative」を始動（2026-12-11 / 2026-12-11）https://digitalpr.jp/r/150762",
+      "Nikkei Asia：Mitsui Fudosan to launch quantum industry networking hub in Tokyo（2026-12-11 / 2026-12-11）https://asia.nikkei.com/business/markets/property/mitsui-fudosan-to-launch-quantum-industry-networking-hub-in-tokyo",
+      "日本取引所グループ マネ部!：債券に投資する際に知っておきたい（解説）https://money-bu-jpx.com/news/article006200/"
+    ],
+    "url": "https://github.com/knishida00/morning-news/releases/download/ep-2026-12-15/2026-12-15.mp3",
+    "bytes": 6059406,
+    "seconds": 757,
+    "sha": "ce91da114229dc50aac1b548fee68f04014155b8",
+    "rev": 1,
+    "play_url": "https://knishida00.github.io/morning-news/audio/2026-12-15.mp3"
+  },
+  {
     "date": "2026-12-14",
     "title": "12月14日 中小企業の賃上げ税制 厳格化で継続へほか",
     "summary": "要件を厳しくして継続する方向となった中小企業向けの賃上げ促進税制、来年1月登録車から最大78万円を軸に再開するEV購入補助、OpenAIの新しい主力モデルGPT-6.3 Astra、ウェイモの無人タクシーの営業エリア拡大。資産形成コラムは1年の貯蓄率の出し方、AI活用コラムはChatGPTの動画読み取りで制作会社への動画の修正指示を速くする方法",
