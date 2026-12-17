@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "12月18日 AI半導体株が急反発 日経平均1700円超高ほか",
+    "summary": "アンソロピックの巨額借り入れ協議の報道などでエヌビディアが急伸し日経平均が1700円超上がったAI半導体株の急反発、初めて90兆円を超える見通しの今年度の税収、日銀の決定を前に161円台に戻した円相場、ロボットの頭脳となるAIの新モデルを出した米新興企業。資産形成コラムは投資方針を紙1枚に書くこと、AI活用コラムはWorkspace StudioのGmailラベル起動と承認ステップで売上・在庫メールを自動で表にする方法",
+    "sources": [
+      "共同通信：東証反発、終値は5万9765円 半導体株買われ1732円高（2026年12月17日 / 2026年12月17日）https://news.yahoo.co.jp/articles/0c16dfec944ae706f930e0ef0077e5668540b865",
+      "株探：マーケット日報 2026年12月17日（2026年12月17日 / 2026年12月17日）https://kabutan.jp/news/marketnews/?b=n202612170977",
+      "共同通信：NY株一時1000ドル超高 AI懸念和らぎ買い優勢（2026年12月17日 / 2026年12月18日）https://news.yahoo.co.jp/articles/aefe1402fdc78d6fbcef4cd4c24f944e6688a39c",
+      "Bloomberg：Goldman, Apollo in Talks on $17 Billion Anthropic Chip Financing Deal（2026年12月16日 米国時間 / 2026年12月16日）https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic",
+      "Micron決算関連：Micron revenue grows 366% to $63.6B and guides to $68B（2026年12月17日 米国時間 / 2026年12月17日）https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
+      "共同通信：26年度税収は初の90兆円超（2026年12月17日 / 2026年12月17日）https://news.yahoo.co.jp/articles/55607795b7a679414ac9740d907438fd4294941a",
+      "NHK：今年度の国の税収 初めて90兆円を超える見通し（2026年12月17日 / 2026年12月17日）https://news.web.nhk/newsweb/na/nd-20261217de92987",
+      "NHK：18日に与党税制改正大綱決定を確認 自民 維新 税調幹部が会談（2026年12月17日 / 2026年12月17日）https://news.web.nhk/newsweb/na/nd-20261217de93338",
+      "共同通信：NY円、161円17〜27銭（2026年12月17日 / 2026年12月17日）https://sanin-chuo.co.jp/articles/-/1136772",
+      "Bloomberg：日銀が12月会合で利上げの公算大、物価2%程度の定着目指す－関係者（2026年12月1日 / 2026年12月1日）https://www.bloomberg.com/jp/news/articles/2026-12-01/TPCO2BKK3NY800",
+      "Forbes：Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation（2026年12月16日 / 2026年12月16日）https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+      "Google Workspace Updates：More control over Workspace Studio flows with per-step approvals, custom Gmail label triggers, and webhook headers（2026年12月14日 / 2026年12月14日）https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
+    ],
+    "url": "https://github.com/knishida00/morning-news/releases/download/ep-2026-12-18/2026-12-18.mp3",
+    "bytes": 5793793,
+    "seconds": 724,
+    "sha": "cc79133f3a4f40d602cd74e7809da98b5651fc58",
+    "rev": 1,
+    "play_url": "https://knishida00.github.io/morning-news/audio/2026-12-18.mp3"
+  },
+  {
     "date": "2026-12-17",
     "title": "12月17日 米中首脳 半導体で協力合意ほか",
     "summary": "米中首脳会談での半導体分野の協力合意、底堅いアメリカの消費と162円台の円相場、11月として過去最高の訪日客、エーザイの39年ぶりのトップ交代、カプコンの完全新作ゲームの世界300万本突破。資産形成コラムは転職で賃金はどう変わるか、AI活用コラムはGeminiのチーム ミニに表示の一次チェックを任せる方法",
