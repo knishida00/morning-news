@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "12月23日 米議会がAI半導体の輸出規制を可決ほか",
+    "summary": "米議会が可決した中国向けAI半導体の輸出規制法案と日本の装置メーカーへの影響、3週間ぶりの高値をつけた原油と急低下した米国の消費者心理、AIや半導体の地方投資を支える別枠予算の案、岩手の民放2局の経営統合検討、月探査機SLIMが見つけたマントル由来とみられる岩石。資産形成コラムは5年さかのぼれる還付申告、AI活用コラムはChromeのGeminiでモールごとの商品ページの食い違いを点検する方法",
+    "sources": [
+      "時事通信：半導体の輸出規制強化法案、米議会を通過 日本企業も影響（2026年12月21日 米国時間 / 2026年12月22日）https://www.jiji.com/jc/article?k=2026122200305&g=int",
+      "日本経済新聞：米のAI半導体輸出規制が成立の公算、下院可決 東京エレクやニコンに影（2026年12月21日 米国時間 / 2026年12月22日）https://www.nikkei.com/article/DGXZQOGN21BFL0R21C26A2000000/",
+      "AFP：米議会、対中半導体輸出規制法案を可決 中国「断固たる措置」（2026年12月21日 米国時間 / 2026年12月22日）https://www.afpbb.com/articles/-/3668487",
+      "共同通信：東証終値425円安（2026年12月22日 / 2026年12月22日）https://news.yahoo.co.jp/articles/b1620a8f19bd829994f42c61ad3ba81423ebc76b",
+      "CNBC：Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure（2026年12月22日 米国時間 / 2026年12月22日）https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+      "CNBC：Oil settles higher as Middle East attacks outweigh concerns about oversupply（2026年12月22日 米国時間 / 2026年12月22日）https://www.cnbc.com/2026/12/21/oil-price-today-wti-brent-hormuz.html",
+      "コンファレンスボード（発表資料）：US Consumer Confidence Retreated in December（2026年12月22日 / 2026年12月22日）https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+      "共同通信：政府、地域経済活性化へ別枠予算 投資促進、5年間支援（2026年12月22日 / 2026年12月22日）https://news.yahoo.co.jp/articles/2edd3993d1f8e52d3ed9029150e5484bc2a3c024",
+      "NHK：テレビ岩手と岩手めんこいテレビ 経営統合へ 同一放送対象地域で異なる系列の民放統合は初（2026年12月22日 / 2026年12月22日）https://news.web.nhk/newsweb/na/nd-20261222de95960",
+      "時事通信：月面にマントル由来の石 探査機SLIMが観測―JAXAなど（2026年12月21日 / 2026年12月21日）https://www.jiji.com/jc/article?k=2026122101019&g=soc",
+      "国税庁：No.2030 還付申告（2026年12月時点）https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2030.htm",
+      "Google：How to create Skills in Gemini in Chrome（2026年12月10日 / 2026年12月10日）https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+    ],
+    "url": "https://github.com/knishida00/morning-news/releases/download/ep-2026-12-23/2026-12-23.mp3",
+    "bytes": 6282596,
+    "seconds": 785,
+    "sha": "da4b192c85fbdc10a151e4c8919178f95b24d195",
+    "rev": 1,
+    "play_url": "https://knishida00.github.io/morning-news/audio/2026-12-23.mp3"
+  },
+  {
     "date": "2026-12-22",
     "title": "12月22日 来年度予算案は150兆円超で調整ほか",
     "summary": "過去最大の150兆円超で調整に入った来年度予算案、データセンターと発電を一体で整えるパワーGX戦略、企業と家計の差が開く12月の月例経済報告、3日続伸の日経平均とグーグルの新しいAI、興行収入130億円を超えた映画VIVANT。資産形成コラムは物価上昇とお金の実質的な価値、AI活用コラムはGeminiの新しい画像編集で商品ページ画像のABテスト案を作る方法",
