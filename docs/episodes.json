@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "12月25日 日産にトヨタとホンダが提携打診ほか",
+    "summary": "トヨタとホンダからの提携打診が伝わり急騰した日産株と自動車再編の行方、トランプ大統領が署名を明言した中国向け半導体規制、AIの動向を利上げ判断の点検ポイントに挙げた日銀の植田総裁、3日ぶりに反発した日経平均ときょう決まる来年度予算案、国産の人型ロボット向け半導体の協業。資産形成コラムは投資の勧誘を見分ける方法、AI活用コラムはClaudeとExcelで新旧商品の在庫切替を試算する方法",
+    "sources": [
+      "NHK：日産 ホンダから資本提携の打診受ける トヨタも提携打診（2026年12月24日 / 2026年12月24日）https://news.web.nhk/newsweb/na/nd-20261224de96761",
+      "共同通信：日産、トヨタと提携交渉へ ホンダと近く出資協議も（2026年12月23〜24日 / 2026年12月24日）https://news.yahoo.co.jp/articles/c9b6fb2618916bb967677e71fb976389e876156a",
+      "ニューズウィーク日本版（ロイター）：トヨタ、11月世界販売7.6％減 中国低迷続き5カ月連続で前年割れ（2026年12月24日 / 2026年12月24日）https://www.newsweekjapan.jp/articles/-/344385",
+      "時事通信：半導体規制法案に署名へ 米大統領が言明―報道（2026年12月24日 米国時間 / 2026年12月25日）https://www.jiji.com/jc/article?k=2026122500093&g=int",
+      "CBS News：Trump says he will sign export controls bill into law（2026年12月24日 米国時間 / 2026年12月24日）https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+      "NHK：日銀植田総裁 利上げ検討にAI動向が重要な要素（2026年12月24日 / 2026年12月24日）https://news.web.nhk/newsweb/na/nd-20261224de96851",
+      "日本銀行：企業向けサービス価格指数（2026年11月速報）（2026年12月24日 / 2026年12月24日）https://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf",
+      "日本経済新聞：東証大引け 日経平均は3日ぶり反発 米中貿易休戦で心理改善（2026年12月24日 / 2026年12月24日）https://www.nikkei.com/article/DGXZQOFL23D860T21C26A2000000/",
+      "日本経済新聞：NYダウ続伸、432ドル高 米中貿易休戦の延長で心理改善（2026年12月24日 米国時間 / 2026年12月25日）https://www.nikkei.com/article/DGXZQOFL24CSI0U6A221C2000000/",
+      "日本経済新聞：2027年度予算案は151.7兆円、高市首相表明 新規国債39.5兆円（2026年12月23日、閣議決定は25日予定 / 2026年12月23日）https://www.nikkei.com/article/DGXZQOUA227OZ0S6A221C2000000/",
+      "テレ東BIZ：国産ヒューマノイド開発で協業 ルネサスとアトム（2026年12月24日 / 2026年12月24日）https://txbiz.tv-tokyo.co.jp/txn/news_txn/post_355004",
+      "警察庁・金融庁・Claude公式：令和8年10月末における特殊詐欺の認知・検挙状況等（2026年10月末時点 / 2026年12月）https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/261204/01.html 、投資詐欺広告への注意喚起（2025年12月）https://www.fsa.go.jp/receipt/toushisagi_koukoku/chuui.html 、Use Claude for Excel（2026年12月時点）https://claude.com/docs/office-agents/excel"
+    ],
+    "url": "https://github.com/knishida00/morning-news/releases/download/ep-2026-12-25/2026-12-25.mp3",
+    "bytes": 6343409,
+    "seconds": 793,
+    "sha": "c302ea9ea4bfcb701785bfe922d49ffa848afbd1",
+    "rev": 1,
+    "play_url": "https://knishida00.github.io/morning-news/audio/2026-12-25.mp3"
+  },
+  {
     "date": "2026-12-24",
     "title": "12月24日 米中が貿易休戦を6か月延長ほか",
     "summary": "来年7月まで延びた米中の貿易休戦と日本の部品調達への影響、エヌビディアの格下げで816円下げた日経平均、3年ぶりの伸びとなった米国の物価指標と円相場、介護サービス2割負担の対象拡大、1週間で100万個売れた食感が変わるアイス。資産形成コラムは春の残業と社会保険料の関係、AI活用コラムはClaudeの予約実行で低評価レビューを毎週仕分けする方法",
