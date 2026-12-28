@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "12月29日 日経平均が6万円割れ、米半導体規制ほか",
+    "summary": "アメリカの半導体規制法が元日に成立する見通しとなる中での日経平均の6万円割れ、日銀の12月会合の「主な意見」、アメリカ軍のキューバ攻撃と原油相場、11月の鉱工業生産と小売販売、大ヒット中のアベンジャーズ最新作。資産形成コラムは日経平均とTOPIXの違い、AI活用コラムはClaude Sheetsで競合価格の比較表を半自動にする方法",
+    "sources": [
+      "日本経済新聞：東証大引け 日経平均は続落、6万円割れ 米半導体輸出規制を懸念（2026年12月28日 / 2026年12月28日）https://www.nikkei.com/article/DGXZQOFL282B30Y6A221C2000000/ 、QUICK：日経平均は続落し6万円割れ（2026年12月28日 / 2026年12月28日）https://moneyworld.jp/news/detail?id=225839",
+      "時事通信：トランプ米大統領、半導体規制法案「署名せぬ」 成立は容認（2026年12月27日 / 2026年12月28日）https://www.jiji.com/jc/article?k=2026122800114&g=int 、ロイター（ニューズウィーク日本版）：半導体輸出規制法案「署名しない」とトランプ氏（2026年12月27日 / 2026年12月28日）https://www.newsweekjapan.jp/articles/-/344555 、ロイター：赤沢経産相、米半導体輸出規制法案に懸念（2026年12月22日 / 2026年12月22日）https://news.infoseek.co.jp/article/22reutersJAPAN_KBN3XR0H8/",
+      "時事通信：利上げ見送れば円安リスク 物価上振れ懸念―日銀12月会合（2026年12月28日 / 2026年12月28日）https://www.jiji.com/jc/article?k=2026122800275&g=eco 、日本銀行：金融政策決定会合における主な意見 2026年（2026年12月28日公表 / 同日）https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/index.htm 、財経新聞：12月28日のNY為替概況（2026年12月28日 米国時間 / 2026年12月29日）https://www.zaikei.co.jp/article/20261229/884765.html",
+      "時事通信：米がキューバ攻撃 無人機、ミサイル計画排除（2026年12月28日 / 2026年12月28日）https://www.jiji.com/jc/article?k=2026122800675&g=int 、AFPBB News：キューバ、米国と断交 外相発表（2026年12月28日 / 2026年12月28日）https://www.afpbb.com/articles/-/3669445 、首相官邸：米国によるキューバへの攻撃等についての会見（2026年12月28日 / 2026年12月28日）https://www.kantei.go.jp/jp/105/actions/202612/28bura2.html",
+      "CNBC：Oil prices edge lower, shaking off U.S. strike on Cuba（2026年12月28日 米国時間 / 2026年12月28日）https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
+      "時事通信：11月鉱工業生産、0.2％上昇 経産省（2026年12月28日 / 2026年12月28日）https://news.yahoo.co.jp/articles/1497ad3bb56336c0d99759aa96a32d349994f873 、NHK：11月の鉱工業生産指数 前月を0.2％上回る（2026年12月28日 / 2026年12月28日）https://news.web.nhk/newsweb/na/nd-20261228de98712",
+      "ロイター（ニューズウィーク日本版）：11月小売販売額は前年比2.2％増、自動車好調や灯油値上げが寄与（2026年12月28日 / 2026年12月28日）https://www.newsweekjapan.jp/articles/-/344562",
+      "マーベル公式：『アベンジャーズ／ドゥームズデイ』早くも国内興収20億円突破（2026年12月24日までの集計 / 2026年12月25日）https://marvel.disney.co.jp/movie/avengers-doomsday/news/20261225_01 、シネマトゥデイ：国内興収20億円突破 元旦から第3弾入プレ配布決定（2026年12月24日までの集計 / 2026年12月）https://www.cinematoday.jp/news/N0158756",
+      "日本取引所グループ：TOPIX（東証株価指数）（指数の説明、2026年12月参照）https://www.jpx.co.jp/markets/indices/topix/ 、日本経済新聞社：日経平均株価算出要領（2026年10月1日版、2026年12月参照）https://indexes.nikkei.co.jp/nkave/archives/file/nikkei_stock_average_guidebook_jp.pdf",
+      "Claude公式：Claude Sheets is now generally available（2026年12月17日 / 2026年12月17日）https://claude.com/changelog/claude-sheets-is-generally-available 、Claude ヘルプセンター：Get started with Claude Sheets（2026年12月参照）https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets"
+    ],
+    "url": "https://github.com/knishida00/morning-news/releases/download/ep-2026-12-29/2026-12-29.mp3",
+    "bytes": 6037672,
+    "seconds": 755,
+    "sha": "2b25d1d0291c88568f16682fc0d33857e3800068",
+    "rev": 1,
+    "play_url": "https://knishida00.github.io/morning-news/audio/2026-12-29.mp3"
+  },
+  {
     "date": "2026-12-28",
     "title": "12月28日 三井住友FG、インド大手銀を買収へほか",
     "summary": "総額1兆円を超える見通しの三井住友FGによるインド大手銀行の買収方針、ソフトバンクグループのAIデータセンター子会社の上場保留、5年で最大1兆6600億円となる在日米軍駐留経費の負担、1月の電気・ガス代の値下がりとコメ在庫の過去最大、京都大学と日立のAIを使った次世代太陽電池と水素の材料開発。資産形成コラムはリボ払いの手数料のしくみ、AI活用コラムはGoogleドライブのGeminiで増えた版のファイルを片づける方法",
