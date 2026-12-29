@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "12月30日 食品値上げ、1〜3月は3倍の4445品目ほか",
+    "summary": "消費税の減税を前に来年1〜3月へ集中する食品の値上げ、6万円台を回復した日経平均と5％台に乗せた米長期金利、グーグルが公表したGeminiのコード盗難、ワタミの上場廃止に向けた買い付けの成立、小糸製作所とJAXAが試作に進む月面車のセンサー。資産形成コラムは1月に始まる18歳未満のNISA、AI活用コラムはClaudeで調査データのクロス集計を半自動にする方法",
+    "sources": [
+      "時事通信（nippon.com）：1〜3月の食品値上げ、今年の3倍に＝4445品、減税控え前倒しか―帝国データ（2026年12月29日 / 2026年12月29日）https://www.nippon.com/ja/articles/-/59650 、NHK：来年3月までの食品値上げ 品目数約3倍（2026年12月29日 / 2026年12月29日）https://news.web.nhk/newsweb/na/nd-20261229de99183 、帝国データバンク：2026年の飲食料品値上げ、2年連続で2万品目超え（2026年12月29日 / 2026年12月29日）https://prtimes.com/main/html/rd/p/000001535.000043465.html",
+      "時事通信（nippon.com）：消費税減税法が成立＝初の引き下げ、来年4月に食品1％（2026年12月14日 / 2026年12月14日）https://www.nippon.com/ja/articles/-/58876",
+      "日本経済新聞：日経平均終値808円高、キューバ攻撃に動じず（2026年12月29日 / 2026年12月29日）https://www.nikkei.com/article/DGXZQOFL290GBTZ21C26A2000000/ 、NHK：株価 値上がり キューバ攻撃の影響は限定的との見方（2026年12月29日 / 2026年12月29日）https://news.web.nhk/newsweb/na/nd-20261229de99210",
+      "CNBC：Stock market news for Dec. 29, 2026（2026年12月29日 米国時間 / 同日）https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html 、フィスコ（財経新聞）：NY外為 ドル底堅い、米7年債入札は低調（2026年12月29日 米国時間 / 2026年12月30日）https://www.zaikei.co.jp/article/20261230/884975.html 、共同通信（OANDA）：NY円、162円台後半（2026年12月29日 米国時間 / 2026年12月30日）https://www.oanda.jp/lab-education/market_news/kn_2026122901000926/",
+      "共同通信：生成AIジェミニのコード盗難 グーグルのシステムに攻撃（2026年12月24〜25日の侵入、29日公表 / 2026年12月30日）https://news.yahoo.co.jp/articles/e66fc57f55a20a70666004186d2a56c17cf2e8c2 、ロイター：グーグル、不正侵入で生成AI「Gemini」2モデルのコード流出（2026年12月29日公表 / 2026年12月30日）https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261230001 、CNBC：Google says attacker stole code of Gemini AI models in cyber breach（2026年12月29日公表 / 同日）https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "時事通信：ワタミへのTOB成立、上場廃止へ（2026年12月29日 / 2026年12月29日）https://www.jiji.com/jc/article?k=2026122900723&g=eco 、日本経済新聞：ワタミ、MBOに伴うTOB成立 上場廃止へ（2026年12月29日 / 2026年12月29日）https://www.nikkei.com/article/DGXZQOUC2921I0Z21C26A2000000/",
+      "日本経済新聞：外資の日本企業買収が過去最高8兆円（2026年の集計 / 2026年12月）https://www.nikkei.com/article/DGXZQOUB16C2X0W6A211C2000000/",
+      "Car Watch：小糸製作所、JAXAと月面探査用有人与圧ローバー向けLiDARの試作に着手（2026年12月24日 / 2026年12月）https://car.watch.impress.co.jp/docs/news/2167680.html 、日本経済新聞：小糸製作所、JAXAと月面探査用センサー 30年代の投入視野（2026年12月24日 / 2026年12月）https://www.nikkei.com/article/DGXZQOUC242960U6A221C2000000/",
+      "日本証券業協会：0歳からNISA口座が開設できるようになります（2027年1月開始の制度の説明、2026年12月参照）https://www.jsda.or.jp/shijyo/seido/tax/nisa_under18.html 、金融庁：NISAを知る（2026年12月参照）https://www.fsa.go.jp/policy/nisa2/know/index.html",
+      "国税庁：No.4402 贈与税がかかる場合（2026年12月参照）https://www.nta.go.jp/taxes/shiraberu/taxanswer/zoyo/4402.htm",
+      "Claude ヘルプセンター：Create and edit files with Claude（2026年12月参照）https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude 、Upload files to Claude（2026年12月参照）https://support.claude.com/en/articles/8241126-uploading-files-to-claude"
+    ],
+    "url": "https://github.com/knishida00/morning-news/releases/download/ep-2026-12-30/2026-12-30.mp3",
+    "bytes": 6433061,
+    "seconds": 804,
+    "sha": "dcc1a374d5785bfb452c51281de619c7c8726f84",
+    "rev": 1,
+    "play_url": "https://knishida00.github.io/morning-news/audio/2026-12-30.mp3"
+  },
+  {
     "date": "2026-12-29",
     "title": "12月29日 日経平均が6万円割れ、米半導体規制ほか",
     "summary": "アメリカの半導体規制法が元日に成立する見通しとなる中での日経平均の6万円割れ、日銀の12月会合の「主な意見」、アメリカ軍のキューバ攻撃と原油相場、11月の鉱工業生産と小売販売、大ヒット中のアベンジャーズ最新作。資産形成コラムは日経平均とTOPIXの違い、AI活用コラムはClaude Sheetsで競合価格の比較表を半自動にする方法",
