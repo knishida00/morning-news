@@ -1,5 +1,29 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "1月2日 週末版 米のカナダ車関税35％、日本勢に打撃ほか",
+    "summary": "アメリカがカナダ製の乗用車への関税を35％に引き上げる布告、AI向け半導体で初めて日本を上回る見通しとなった韓国の輸出額、大統領の署名なしで成立へ向かう米半導体規制法、5か月ぶりの円安と介入ゼロ、九州大学などが合成したニッケルだけの新しい結晶を振り返り、来週の注目予定を展望する週末版。資産形成コラムは老後に足りない額の計算のしかた、AI活用コラムはClaudeで複数社の見積書を比較表にする方法",
+    "sources": [
+      "ロイター（ニューズウィーク日本版）：米、カナダ製乗用車関税35%に引き上げへ トヨタなどに影響（2026年12月31日 米国時間 / 2027年1月1日）https://www.newsweekjapan.jp/articles/-/344840 、時事通信：対カナダ車関税35％へ 日本メーカーに打撃（2026年12月31日 米国時間 / 2027年1月1日）https://www.jiji.com/jc/article?k=2027010100218&g=int 、共同通信：米、カナダ車関税35％へ 発動日は未定（同）https://news.yahoo.co.jp/articles/c8140229768aab472b5694e8149f0d2929554400",
+      "毎日新聞：韓国26年輸出額で日本超え 1兆1931億ドルで世界4位へ（2027年1月1日 / 同日）https://news.yahoo.co.jp/articles/04ae23fb15d3ad6980151eaf9395d3562086c9c2 、聯合ニュース：韓国の26年輸出額 約1.2兆ドルで過去最高（2027年1月1日 / 同日）https://news.yahoo.co.jp/articles/08499b1d561b7fe8761d631216b29dcc8cfb94c4",
+      "AFP＝時事：トランプ氏、半導体輸出規制強化法案に署名せず 成立は容認へ（2026年12月27日 / 2026年12月）https://news.yahoo.co.jp/articles/dbd61a9d7889e4d7c51e978a87cc1273d3a6b641 、CBS News：What's in the chip bill that Trump says he won't sign?（2027年1月1日成立見込み / 2026年12月）https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+      "ブルームバーグ：China Set to Start With Measured Retaliation Over US Chip Curbs（2026年12月30日 / 同日）https://finance.yahoo.com/technology/ai/articles/china-set-start-measured-retaliation-120000855.html",
+      "日本経済新聞：NY円相場、反落 1ドル=162円95銭〜163円05銭 5カ月ぶり安値（2026年12月31日 米国時間 / 2027年1月1日）https://www.nikkei.com/article/DGXZQOFL311U50R31C26A2000000/",
+      "財務省：外国為替平衡操作の実施状況（2026年12月30日公表 / 新着情報）https://www.mof.go.jp/public_relations/whats_new/202612.html 、みんかぶFX：11月27日〜12月28日の外国為替平衡操作額はゼロ円（2026年12月30日 / 同日）https://fx.minkabu.jp/news/388438",
+      "科学技術振興機構・九州大学ほか：ニッケルのみで構成された「超欠陥プルシアンブルー類似体」の合成（2026年12月28日 / 同日）https://www.jst.go.jp/pr/announce/20261228/index.html",
+      "ロイター（ニューズウィーク日本版）：イラン攻撃「差し迫った」計画なし、トランプ氏が記者団に発言（2026年12月31日 米国時間 / 2027年1月1日）https://www.newsweekjapan.jp/articles/-/344842 、労働政策研究・研修機構：労働統計公表日一覧（2027年1月7日公表予定 / 2027年1月2日参照）https://www.jil.go.jp/kokunai/statistics/kohyobi/index.html",
+      "総務省統計局：家計調査報告 家計収支編 2025年平均結果の概要（2025年平均 / 2026年公表）https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_gaikyo2025.pdf 、厚生労働省：令和6年簡易生命表（2024年 / 2025年公表）https://www.mhlw.go.jp/toukei/saikin/hw/life/life24",
+      "Claude ヘルプ：Create and edit files with Claude（常設ページ / 2026年12月11日更新）https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude 、Upload files to Claude（常設ページ / 2026年12月22日更新）https://support.claude.com/en/articles/8241126-upload-files-to-claude",
+      "re-birth-ai：見積書の比較をAIに頼むには 税・数量・保守条件をそろえる手順（公開日の記載は未確認 / 2027年1月2日参照）https://re-birth-ai.com/ai-quotation-comparison-scope-tax-review/"
+    ],
+    "url": "https://github.com/knishida00/morning-news/releases/download/ep-2027-01-02/2027-01-02.mp3",
+    "bytes": 6581019,
+    "seconds": 823,
+    "sha": "a1e57773c919e2193d528fdce7b418fbeb84319d",
+    "rev": 1,
+    "play_url": "https://knishida00.github.io/morning-news/audio/2027-01-02.mp3"
+  },
+  {
     "date": "2027-01-01",
     "title": "1月1日 週末版 原油急騰と米国の銅関税ほか",
     "summary": "イラン攻撃の再開検討が伝わり7％上がった原油と米国株の4日続落、元日に始まる米国の精製銅への15％関税、SKハイニックスによる約1兆1000億円の半導体装置の購入、大手5行の1月の住宅ローン金利、理研とソニーが開発した元素を見分けるX線センサーを振り返り、年明けの注目予定を展望する元日の週末版。資産形成コラムは住宅ローンの借りられる額と返せる額の違い、AI活用コラムはGmailのGeminiで休み明けの未読メールを仕分ける方法",
